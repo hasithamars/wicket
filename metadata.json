@@ -1,0 +1,6 @@
+{
+  "name": "CreaseSight",
+  "description": "Real-time cricket wicket computer vision video recorder and DRS review tool for LBW, tip catches, and run-outs.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
